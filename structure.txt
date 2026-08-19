@@ -1,0 +1,9 @@
+CodSoft_PythonProgramming_Task2
+│
+├── calcul.py
+├── README.md
+├── requirements.txt
+└── screenshots & video link
+    ├── interface.png
+    └── output.png
+    └── video link
